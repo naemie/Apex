@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Apex iGaming Solution</title>
+    <link rel="icon" type="image/png" href="./image/apexlogo.png">
+    <meta name="description" content="Apex iGaming Solution provides complete platform setup, branding, gateway integration, training, and support for influencer-led brands and operators.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="script.js"></script>
+</head>
+<body class="font-body selection:bg-gold selection:text-dark-bg">
+
+    <div id="loader" class="fixed inset-0 z-[9999] bg-dark-bg flex flex-col items-center justify-center transition-opacity duration-1000">
+        <img src="./image/apexlogo.png" alt="Apex Logo" class="h-24 w-auto object-contain mb-8 filter drop-shadow-[0_0_25px_rgba(212,175,55,0.6)]" onerror="this.style.display='none'">
+        <div class="font-heading text-2xl md:text-3xl font-medium tracking-[0.4em] text-gold-metallic">APEX</div>
+    </div>
+
+    <nav class="fixed top-0 left-0 w-full backdrop-blur-xl bg-[#030303]/85 border-b border-gold/20 z-[60] transition-all duration-500 shadow-sm" id="navbar"> 
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 h-24">
+            
+            <a href="#home" class="flex items-center gap-4 group z-50">
+                <img src="./image/apexlogo.png" alt="Apex Logo" class="h-10 w-auto object-contain transition-transform duration-700 group-hover:scale-105" onerror="this.style.display='none'">
+                <h1 class="text-xl md:text-2xl font-bold tracking-[0.3em] text-gold-metallic transition-all duration-300">APEX</h1>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8">
+                <a href="#home" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Home</a>
+                <a href="#why-us" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Why Us</a>
+                <a href="#solutions" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Solutions</a>
+                <a href="#gateway" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Gateway</a>
+                <a href="#process" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Process</a>
+                <a href="#portfolio" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">Portfolio</a>
+                <a href="#faq" class="nav-link text-xs font-bold uppercase tracking-[0.2em] py-2">FAQ</a>
+                <a href="#contact" class="btn-gold-solid px-7 py-3 ml-4 text-xs font-bold uppercase tracking-[0.2em] rounded-sm">
+                    Start Project
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="lg:hidden text-gold focus:outline-none z-[60]" aria-label="Toggle Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 transition-transform duration-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" id="menu-icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-[#030303]/95 backdrop-blur-3xl z-[55] hidden flex-col justify-center items-center opacity-0 transition-opacity duration-500">
+        <div class="flex flex-col items-center gap-8 w-full px-6">
+            <a href="#home" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Home</a>
+            <a href="#why-us" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Why Us</a>
+            <a href="#solutions" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Solutions</a>
+            <a href="#gateway" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Gateway</a>
+            <a href="#process" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Process</a>
+            <a href="#portfolio" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">Portfolio</a>
+            <a href="#faq" class="mobile-link text-lg font-medium text-gray-300 hover:text-gold uppercase tracking-[0.3em] transition-colors">FAQ</a>
+            <a href="#contact" class="mobile-link btn-gold-solid px-8 py-4 mt-6 text-sm font-bold uppercase tracking-[0.2em] rounded-sm w-full max-w-xs text-center">
+                Start Project
+            </a>
+        </div>
+    </div>
+
+    <header id="home" class="relative pt-32 pb-20 lg:pt-56 lg:pb-40 overflow-hidden min-h-[95vh] flex items-center justify-center">
+        <div class="ambient-glow top-0 left-1/2 -translate-x-1/2"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 flex flex-col items-center text-center reveal">
+            <div class="inline-block px-5 py-2 mb-8 border border-gold/40 bg-[#050505]/60 backdrop-blur-md text-gold text-xs font-bold tracking-[0.3em] uppercase rounded-sm">
+                PORTFOLIO
+            </div>
+            
+            <h1 class="hero-title font-heading text-3xl md:text-4xl lg:text-6xl font-black uppercase tracking-[0.1em] mb-8 drop-shadow-2xl">
+    APEX IGAMING SOLUTION
+</h1>
+            
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed font-medium tracking-wide">
+                We help influencers and operators launch secure, scalable, and revenue-ready platforms with full setup, automation, integration, and long-term support.
+            </p>
+
+            <div class="mt-6 mb-10 flex flex-col items-center gap-3 w-full">
+    
+
+    <div class="mt-6 mb-10 flex flex-col items-center gap-3 w-full">
+    
+              <div class="flex flex-wrap justify-center items-center gap-x-2 md:gap-x-4 gap-y-1 text-gold-DEFAULT font-bold tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs md:text-sm">
+                  <span class="whitespace-nowrap">Performance</span>
+                  <span class="text-[#D4AF37] opacity-50">|</span>
+                  <span class="whitespace-nowrap">Security</span>
+                  <span class="text-[#D4AF37] opacity-50">|</span>
+                  <span class="whitespace-nowrap">Scalability</span>
+              </div>
+
+              <div class="flex flex-wrap justify-center items-center gap-x-2 md:gap-x-4 gap-y-1 text-white font-medium tracking-wide text-[10px] md:text-xs uppercase">
+                  <span class="whitespace-nowrap">Your Vision</span>
+                  <span class="text-white opacity-50">|</span>
+                  <span class="whitespace-nowrap">Our Platform</span>
+                  <span class="text-white opacity-50">|</span>
+                  <span class="whitespace-nowrap">Shared Success</span>
+              </div>
+          </div>
+
+
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 w-full sm:w-auto">
+                <a href="#contact" class="btn-gold-solid w-full sm:w-auto px-10 py-4 font-bold uppercase tracking-[0.2em] rounded-sm text-sm">
+                    Start a Project
+                </a>
+                <a href="#portfolio" class="btn-gold-outline w-full sm:w-auto px-10 py-4 font-bold uppercase tracking-[0.2em] rounded-sm text-sm">
+                    View Portfolio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="section-separator"></div>
+
+    <section class="py-20 relative z-10 bg-[#080808]">
+        <div class="container mx-auto px-6 text-center max-w-4xl reveal">
+            <h2 class="font-heading text-sm font-bold text-gold uppercase tracking-[0.4em] mb-6">EXECUTIVE SUMMARY</h2>
+            <p class="text-2xl md:text-4xl text-white font-medium tracking-wide mb-6 leading-tight">Built for Fast, Secure, and Guided Platform Launches</p>
+            <p class="text-gray-300 text-lg leading-relaxed font-medium">
+                Apex iGaming Solution delivers a complete turnkey platform engineered for stability, secure transactions, scalable growth, and long-term operational support.
+            </p>
+        </div>
+    </section>
+
+    <div class="section-separator"></div>
+
+    <section id="why-us" class="py-32 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-gold-metallic uppercase tracking-[0.2em] mb-6">WHY CHOOSE APEX</h2>
+                <p class="text-gray-300 text-lg font-medium tracking-wide">Premium Execution, Clear Communication, Reliable Delivery</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <div class="premium-card reveal group">
+                    <div class="text-gold/40 font-heading text-6xl font-bold mb-6 transition-colors duration-500 group-hover:text-gold/80">01</div>
+                    <h3 class="font-heading text-xl font-bold text-white uppercase tracking-[0.15em] mb-4">Strategy First</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed font-medium">
+                        We align the platform setup with your audience, operations, payment flow, and growth goals.
+                    </p>
+                </div>
+                <div class="premium-card reveal group" style="transition-delay: 100ms;">
+                    <div class="text-gold/40 font-heading text-6xl font-bold mb-6 transition-colors duration-500 group-hover:text-gold/80">02</div>
+                    <h3 class="font-heading text-xl font-bold text-white uppercase tracking-[0.15em] mb-4">Built for Scale</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed font-medium">
+                        Our solutions are designed for stability, security, integrations, and long-term expansion.
+                    </p>
+                </div>
+                <div class="premium-card reveal group" style="transition-delay: 200ms;">
+                    <div class="text-gold/40 font-heading text-6xl font-bold mb-6 transition-colors duration-500 group-hover:text-gold/80">03</div>
+                    <h3 class="font-heading text-xl font-bold text-white uppercase tracking-[0.15em] mb-4">Guided Support</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed font-medium">
+                        We provide onboarding, walkthroughs, and support so clients understand how everything works.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-32 relative bg-[#080808]">
+        <div class="ambient-glow top-1/2 right-0 -translate-y-1/2 opacity-30"></div>
+        <div class="section-separator absolute top-0 left-0"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-gold-metallic uppercase tracking-[0.2em] mb-6">OUR SOLUTIONS</h2>
+                <p class="text-gray-300 text-lg font-medium tracking-wide">End-to-End Digital & Platform Solutions</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <div class="premium-card reveal">
+                    <div class="flex flex-col items-start mb-8 pb-6 border-b border-gold/20">
+                        <i class="fa-solid fa-layer-group text-3xl text-gold mb-6"></i>
+                        <h3 class="font-heading text-lg font-bold text-white uppercase tracking-[0.15em]">Platform Solutions</h3>
+                    </div>
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Full Platform Setup
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Payment Integration
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> SMS Verification System
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="premium-card reveal" style="transition-delay: 100ms;">
+                    <div class="flex flex-col items-start mb-8 pb-6 border-b border-gold/20">
+                        <i class="fa-solid fa-code text-3xl text-gold mb-6"></i>
+                        <h3 class="font-heading text-lg font-bold text-white uppercase tracking-[0.15em]">Automation & Dev</h3>
+                    </div>
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Task Automation Solutions
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Custom Web Development
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> System Integration Services
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="premium-card reveal" style="transition-delay: 200ms;">
+                    <div class="flex flex-col items-start mb-8 pb-6 border-b border-gold/20">
+                        <i class="fa-solid fa-headset text-3xl text-gold mb-6"></i>
+                        <h3 class="font-heading text-lg font-bold text-white uppercase tracking-[0.15em]">Support & Ops</h3>
+                    </div>
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Support Operations & Training
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Backend Operations
+                        </li>
+                        <li class="flex items-start gap-4 text-gray-300 text-sm font-medium">
+                            <i class="fa-solid fa-check text-gold mt-1 text-xs"></i> Branding & Design
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section-separator absolute bottom-0 left-0"></div>
+    </section>
+
+    <section id="gateway" class="py-32 relative overflow-hidden">
+        <div class="container mx-auto px-6 max-w-5xl text-center reveal">
+            <div class="w-24 h-24 mx-auto border border-gold/40 rounded-full flex items-center justify-center mb-10 shadow-gold-glow relative">
+                <div class="absolute inset-0 rounded-full bg-gold/10 animate-pulse"></div>
+                <i class="fa-solid fa-wallet text-4xl text-gold"></i>
+            </div>
+            <h2 class="font-heading text-3xl md:text-5xl font-bold text-gold-metallic uppercase tracking-[0.2em] mb-6">GATEWAY</h2>
+            <p class="text-gray-300 mb-16 text-lg font-medium tracking-wide">Secure Gateway & System Integration</p>
+
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="premium-card !p-8">
+                    <div class="flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-shield text-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-200 font-medium text-sm tracking-wide">Licensed ready-to-operate system</p>
+                    </div>
+                </div>
+                <div class="premium-card !p-8">
+                    <div class="flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-money-bill-transfer text-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-200 font-medium text-sm tracking-wide">Fast, secure, and reliable deposit and withdrawal processing</p>
+                    </div>
+                </div>
+                <div class="premium-card !p-8">
+                    <div class="flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-server text-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-200 font-medium text-sm tracking-wide">High-volume capable infrastructure</p>
+                    </div>
+                </div>
+                <div class="premium-card !p-8">
+                    <div class="flex items-center gap-5">
+                        <div class="w-12 h-12 rounded-full bg-gold/10 border border-gold/30 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-bolt text-gold text-lg"></i>
+                        </div>
+                        <p class="text-gray-200 font-medium text-sm tracking-wide">Stable and continuous payment processing system</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 relative bg-[#080808]">
+        <div class="section-separator absolute top-0 left-0"></div>
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="grid lg:grid-cols-2 gap-20">
+                <div class="reveal">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-1px bg-gold"></div>
+                        <h2 class="font-heading text-sm font-bold text-gold uppercase tracking-[0.3em]">Confidence</h2>
+                    </div>
+                    <h3 class="font-heading text-3xl md:text-4xl font-bold text-white uppercase tracking-[0.1em] mb-6 leading-tight">BUILT FOR CONFIDENCE</h3>
+                    <p class="text-gray-300 mb-10 text-lg font-medium">Designed to Make Clients Feel Secure</p>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Transparent communication before and after launch
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Virtual meet or in-person discussion available
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Guided backend walkthrough and team training
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Ongoing technical support and maintenance readiness
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="reveal" style="transition-delay: 100ms;">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="w-12 h-1px bg-gold"></div>
+                        <h2 class="font-heading text-sm font-bold text-gold uppercase tracking-[0.3em]">Trust</h2>
+                    </div>
+                    <h3 class="font-heading text-3xl md:text-4xl font-bold text-white uppercase tracking-[0.1em] mb-6 leading-tight">SECURITY & TRUST</h3>
+                    <p class="text-gray-300 mb-10 text-lg font-medium">Client Trust & Security</p>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Real and verified team
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Open to virtual meetings or in-person discussions
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Step-by-step onboarding guidance
+                        </li>
+                        <li class="flex items-start gap-5 text-gray-200 font-medium text-sm tracking-wide">
+                            <i class="fa-solid fa-check text-gold mt-1 text-sm"></i> Ongoing support from setup to launch
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="section-separator absolute bottom-0 left-0"></div>
+    </section>
+
+    <section id="process" class="py-32 relative">
+        <div class="container mx-auto px-6 max-w-7xl">
+            <div class="text-center max-w-3xl mx-auto mb-20 reveal">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-gold-metallic uppercase tracking-[0.2em] mb-6">HOW IT WORKS</h2>
+                <p class="text-gray-300 text-lg font-medium tracking-wide">Simple & Guided Process</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 text-center reveal">
+                
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">01</span>
+                    <i class="fa-regular fa-comments text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Consultation</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">02</span>
+                    <i class="fa-solid fa-server text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Platform Setup</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">03</span>
+                    <i class="fa-solid fa-puzzle-piece text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Integration</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">04</span>
+                    <i class="fa-solid fa-chart-line text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Marketing Strategy</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">05</span>
+                    <i class="fa-solid fa-clock-rotate-left text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">24/7 Support</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">06</span>
+                    <i class="fa-solid fa-cubes text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Digital Solutions</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square">
+                    <span class="absolute top-4 left-4 text-white/10 font-heading text-3xl font-black">07</span>
+                    <i class="fa-solid fa-users-viewfinder text-4xl text-gold mb-4"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs">Training</h4>
+                </div>
+
+                <div class="premium-card !p-8 flex flex-col items-center justify-center aspect-square relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-gold/10 transition-opacity group-hover:bg-gold/20"></div>
+                    <span class="absolute top-4 left-4 text-gold/30 font-heading text-3xl font-black z-10">08</span>
+                    <i class="fa-solid fa-rocket text-4xl text-gold mb-4 z-10"></i>
+                    <h4 class="font-heading text-white font-bold uppercase tracking-[0.1em] text-xs z-10">Launch & Support</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-32 relative bg-[#080808]">
+        <div class="section-separator absolute top-0 left-0"></div>
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-24 reveal">
+                <p class="text-gold font-bold text-xs tracking-[0.4em] uppercase mb-4">Portfolio Showcase</p>
+                <h2 class="font-heading text-4xl md:text-6xl font-bold text-white uppercase tracking-[0.1em] mb-6">OUR PROJECTS</h2>
+                <p class="text-gray-300 text-lg font-medium tracking-wide">Click any project to visit the live platform.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/darnalogo.png" alt="PHDARNA Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">PHDARNA</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://www.phdarna888.net/" class="absolute inset-0 z-20" aria-label="Visit PHDARNA Site"></a>
+                </div>
+
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]" style="transition-delay: 100ms;">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/sanggrelogo.gif" alt="SANGGREPH Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">SANGGREPH</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://www.sanggreph88.net/" class="absolute inset-0 z-20" aria-label="Visit SANGGREPH Site"></a>
+                </div>
+
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]" style="transition-delay: 200ms;">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/bingologo.png" alt="SUPREME BINGO Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">SUPREME BINGO</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://www.bingosupreme88.net/" class="absolute inset-0 z-20" aria-label="Visit SUPREME BINGO Site"></a>
+                </div>
+
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/supremebetlogo.png" alt="SUPREME BET Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">SUPREME BET</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://supremebet88.net/" class="absolute inset-0 z-20" aria-label="Visit SUPREME BET Site"></a>
+                </div>
+
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]" style="transition-delay: 100ms;">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/diwatalogo.gif" alt="DIWATA PH Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">DIWATA PH</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://www.diwataph77.net/" class="absolute inset-0 z-20" aria-label="Visit DIWATA PH Site"></a>
+                </div>
+
+                <div class="portfolio-frame group reveal flex flex-col items-center justify-center text-center min-h-[320px]" style="transition-delay: 200ms;">
+                    <div class="w-32 h-32 mb-10 relative z-10 transform group-hover:scale-105 transition-transform duration-700 flex items-center justify-center">
+                        <img src="./image/phlakaslogo.gif" alt="PHLAKAS Logo" class="max-w-full max-h-full object-contain filter drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div style="display:none;" class="w-full h-full border border-gold/40 rounded-full items-center justify-center text-gold font-bold text-xs uppercase tracking-[0.2em]">Logo</div>
+                    </div>
+                    <div class="relative z-10">
+                        <h3 class="font-heading text-lg font-bold text-white mb-4 tracking-[0.3em] uppercase">PHLAKAS</h3>
+                        <div class="h-1px w-12 bg-gold mx-auto mb-4"></div>
+                        <p class="text-[10px] font-bold text-gold/90 tracking-[0.2em] uppercase">Full Setup • Branding • Gateway</p>
+                    </div>
+                    <a href="https://www.phlakas88.net/" class="absolute inset-0 z-20" aria-label="Visit PHLAKAS Site"></a>
+                </div>
+
+            </div>
+        </div>
+        <div class="section-separator absolute bottom-0 left-0"></div>
+    </section>
+
+    <section id="faq" class="py-32 relative">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-20 reveal">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-gold-metallic uppercase tracking-[0.2em] mb-6">FAQ</h2>
+                <p class="text-gray-300 text-lg font-medium tracking-wide">Common Questions</p>
+            </div>
+
+            <div class="space-y-3">
+                <details class="faq-item group reveal" open>
+                    <summary class="flex justify-between items-center font-bold cursor-pointer list-none py-6 text-white uppercase tracking-[0.1em] text-sm hover:text-gold transition-colors">
+                        <span>How long does setup take?</span>
+                        <span class="transition-transform duration-500 group-open:rotate-180">
+                            <i class="fa-solid fa-plus text-gold group-open:hidden"></i>
+                            <i class="fa-solid fa-minus text-gold hidden group-open:block"></i>
+                        </span>
+                    </summary>
+                    <div class="text-gray-300 pb-8 text-sm leading-relaxed font-medium pl-4 border-l-2 border-gold/40 ml-2 mt-2">
+                        Typical deployment takes a few days depending on integrations.
+                    </div>
+                </details>
+
+                <details class="faq-item group reveal">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer list-none py-6 text-white uppercase tracking-[0.1em] text-sm hover:text-gold transition-colors">
+                        <span>Can we meet or talk first?</span>
+                        <span class="transition-transform duration-500 group-open:rotate-180">
+                            <i class="fa-solid fa-plus text-gold group-open:hidden"></i>
+                            <i class="fa-solid fa-minus text-gold hidden group-open:block"></i>
+                        </span>
+                    </summary>
+                    <div class="text-gray-300 pb-8 text-sm leading-relaxed font-medium pl-4 border-l-2 border-gold/40 ml-2 mt-2">
+                        Yes, we are available via Telegram or virtual meetings for full discussion.
+                    </div>
+                </details>
+
+                <details class="faq-item group reveal">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer list-none py-6 text-white uppercase tracking-[0.1em] text-sm hover:text-gold transition-colors">
+                        <span>Is the system secure?</span>
+                        <span class="transition-transform duration-500 group-open:rotate-180">
+                            <i class="fa-solid fa-plus text-gold group-open:hidden"></i>
+                            <i class="fa-solid fa-minus text-gold hidden group-open:block"></i>
+                        </span>
+                    </summary>
+                    <div class="text-gray-300 pb-8 text-sm leading-relaxed font-medium pl-4 border-l-2 border-gold/40 ml-2 mt-2">
+                        We use stable infrastructure with secure transaction handling.
+                    </div>
+                </details>
+
+                <details class="faq-item group reveal">
+                    <summary class="flex justify-between items-center font-bold cursor-pointer list-none py-6 text-white uppercase tracking-[0.1em] text-sm hover:text-gold transition-colors">
+                        <span>Do you provide support after launch?</span>
+                        <span class="transition-transform duration-500 group-open:rotate-180">
+                            <i class="fa-solid fa-plus text-gold group-open:hidden"></i>
+                            <i class="fa-solid fa-minus text-gold hidden group-open:block"></i>
+                        </span>
+                    </summary>
+                    <div class="text-gray-300 pb-8 text-sm leading-relaxed font-medium pl-4 border-l-2 border-gold/40 ml-2 mt-2">
+                        Yes, we offer continuous support and maintenance.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 relative overflow-hidden bg-[#050505]">
+        <div class="section-separator absolute top-0 left-0"></div>
+        <div class="ambient-glow top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-20"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="premium-card p-12 md:p-20 text-center max-w-4xl mx-auto reveal border border-gold/20 !bg-transparent backdrop-blur-md">
+                <p class="text-gold uppercase tracking-[0.4em] text-xs font-bold mb-6">Direct Support</p>
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-white uppercase tracking-[0.1em] mb-8 leading-tight">READY TO LAUNCH?</h2>
+                <div class="h-1px w-20 bg-gold mx-auto mb-8"></div>
+                <p class="text-gray-300 text-lg mb-12 max-w-2xl mx-auto leading-relaxed font-medium">
+                    Proceed with a complete, guided setup built for performance, security, scalability, marketing readiness, and long-term growth.
+                </p>
+                
+                <div class="mt-12 flex flex-col items-center gap-4 w-full max-w-3xl mx-auto px-4">
+
+                    <a href="mailto:info@apexcoretech.com" 
+                       class="btn-gold-solid w-full px-10 py-5 text-xs font-bold uppercase tracking-[0.2em] rounded-sm flex items-center justify-center gap-3">
+                        <i class="fas fa-envelope text-lg"></i>
+                        <span>info@apexcoretech.com</span>
+                    </a>
+
+                    <!-- Telegram Buttons -->
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4 w-full">
+                        
+                        <div class="w-full sm:w-1/2">
+                            <a href="https://t.me/polluxd888" target="_blank" rel="noopener" 
+                               class="btn-gold-solid w-full h-full px-10 py-5 text-xs font-bold uppercase tracking-[0.2em] rounded-sm flex items-center justify-center gap-3">
+                                <i class="fa-brands fa-telegram text-lg"></i>
+                                <span>Message Pollux</span>
+                            </a>
+                        </div>
+
+                        <div class="w-full sm:w-1/2">
+                            <a href="https://t.me/Jinwooxnx" target="_blank" rel="noopener" 
+                               class="btn-gold-solid w-full h-full px-10 py-5 text-xs font-bold uppercase tracking-[0.2em] rounded-sm flex items-center justify-center gap-3">
+                                <i class="fa-brands fa-telegram text-lg"></i>
+                                <span>Message Jinwoo</span>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+    </section>
+
+    <footer class="py-12 border-t border-gold/20 bg-[#030303] text-center">
+        <div class="container mx-auto px-6">
+            <img src="./image/apexlogo.png" alt="Apex Logo" class="h-10 w-auto mx-auto mb-6 opacity-30 grayscale" onerror="this.style.display='none'">
+            <p class="text-gray-500 font-bold text-xs uppercase tracking-[0.2em]">© 2026 Apex iGaming Solution. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://t.me/polluxd888" 
+   target="_blank" 
+   rel="noopener" 
+   aria-label="Chat with Apex on Telegram" 
+   class="telegram-btn-group group fixed bottom-8 right-8 z-[100] bg-gradient-to-r from-[#B38728] to-[#FBF5B7] text-[#050505] h-16 w-16 hover:w-44 rounded-full font-bold shadow-gold-intense flex items-center justify-start overflow-hidden px-0 hover:-translate-y-1 transition-all duration-500">
+    
+    <div class="h-16 w-16 flex items-center justify-center shrink-0">
+        <i class="fa-brands fa-telegram text-3xl"></i>
+    </div>
+    
+    <span class="whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-500 font-heading text-sm font-bold tracking-[0.1em] uppercase -ml-1 pr-6">
+        Contact Us
+    </span>
+    
+</a>
+
+    <button id="scrollToTop" aria-label="Scroll to top" class="fixed bottom-28 right-8 z-40 w-12 h-12 rounded-full flex items-center justify-center border border-gold/40 text-gold bg-[#050505]/80 shadow-md hover:bg-gold hover:text-[#050505] transition-all duration-500 backdrop-blur-sm">
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+</body>
+</html>
